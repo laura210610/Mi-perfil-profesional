@@ -1,0 +1,127 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FUENTE Y FONDO */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e4bed5;
+    color: #333;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.cv-container {
+    max-width: 900px;
+    margin: 40px auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    display: flex;
+    gap: 30px;
+}
+
+/* COLUMNA IZQUIERDA */
+.left-column {
+    flex: 1;
+    max-width: 250px;
+}
+
+/* COLUMNA DERECHA */
+.right-column {
+    flex: 2;
+}
+
+/* FOTO DE PERFIL */
+.profile-pic {
+    width: 100%;
+    border-radius: 50%;
+    border: 4px solid #b975a5;
+    margin-bottom: 20px;
+}
+
+/* DATOS PERSONALES Y HABILIDADES - TÍTULOS ROSADOS */
+.left-column h3 {
+    color: #db34bf;         /* mismo rosado que los h2 */
+    border-bottom: 2px solid #db34bf;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* DATOS PERSONALES */
+.personal-info p {
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+.personal-info strong {
+    color: #db34b1;
+}
+
+/* SECCIONES DERECHO */
+.right-column h2 {
+    color: #db34bf;
+    border-bottom: 2px solid #db34bf;
+    padding-bottom: 5px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.right-column p {
+    line-height: 1.6;
+}
+
+.right-column ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.right-column li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.right-column li::before {
+    content: "•";
+    color: #db34d3;
+    position: absolute;
+    left: 0;
+}
+
+/* HABILIDADES */
+.skills p {
+    margin: 10px 0 5px;
+}
+
+.skill-bar {
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 12px;
+    margin-bottom: 10px;
+}
+
+.skill-level {
+    height: 100%;
+    background-color: #db34a9;
+    width: 0;
+    /* Se puede ajustar inline */
+    border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+    .cv-container {
+        flex-direction: column;
+    }
+
+    .left-column,
+    .right-column {
+        max-width: 100%;
+    }
+}
